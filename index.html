@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Webpage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- ADD THIS LINE -->
+    <link href="./style.css" rel="stylesheet">
+    <style>
+      /* Keep your existing inline styles */
+      html { scroll-behavior: smooth; }
+      .navbar-nav .nav-link { cursor: pointer; }
+    </style>
+  </head>
+
+<body>
+  <!-- Header with Navbar -->
+  <header class="border-bottom" id="header">
+    <div class="container">
+      <nav class="navbar navbar-expand-md">
+        <a href="/" class="navbar-brand d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+          <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+            <use xlink:href="#bootstrap"></use>
+          </svg>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav me-auto mb-2 mb-md-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" data-scroll-to="hero-section">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-scroll-to="about-section">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" data-scroll-to="features-section">Features</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero-section" class="p-5 mb-4 bg-light rounded-3">
+    <div class="container-fluid py-5">
+      <h1 class="display-5 fw-bold">Welcome to My Website</h1>
+      <p class="col-md-8 fs-4">This page is built using Bootstrap components.</p>
+      <!-- Updated: Direct link to Bootstrap official website -->
+      <a href="https://getbootstrap.com/" target="_blank" class="btn btn-primary btn-lg">
+        Learn more about Bootstrap
+      </a>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container marketing">
+      <!-- About Section - "Get to Know Me" (Rectangular Images) -->
+      <section id="about-section" class="mb-5">
+        <div class="text-center mb-5">
+          <h1 class="display-4 fw-bold">Get to Know Me</h1>
+          <p class="lead text-body-secondary fs-4">Learn more about who I am and what I do.</p>
+        </div>
+
+        <!-- FEATURETTES (Rectangular Images) -->
+        <div class="row featurette mb-5">
+          <div class="col-md-7">
+            <h2 class="featurette-heading fw-normal lh-1">A Little About Me. <span class="text-body-secondary"></span></h2>
+            <p class="lead">I'm Regie Mae, someone who loves to learn and explore new opportunities. I'm focused on growing my skills, achieving my goals, and building a successful future.</p>
+          </div>
+          <div class="col-md-5">
+            <img src="./reg.jpg" class="featurette-image img-fluid mx-auto rounded shadow" style="width:500px; height:500px; object-fit:cover;" alt="About Me">
+          </div>
+        </div>
+        <hr class="featurette-divider">
+        <div class="row featurette mb-5">
+          <div class="col-md-7 order-md-2">
+            <h2 class="featurette-heading fw-normal lh-1">My Hobbies<span class="text-body-secondary"></span></h2>
+            <p class="lead">When I'm not learning or working toward my goals, I enjoy relaxing and recharging. I love sleeping, eating, and staying active with a little badminton and football. I also like doing makeup when I'm bored as a fun way to spend my time.</p>
+          </div>
+          <div class="col-md-5 order-md-1">
+            <img src="./hobby.jpg" class="featurette-image img-fluid mx-auto rounded shadow" style="width:500px; height:500px; object-fit:cover;" alt="Hobbies Image">
+          </div>
+        </div>
+        <hr class="featurette-divider">
+        <div class="row featurette mb-5">
+          <div class="col-md-7">
+            <h2 class="featurette-heading fw-normal lh-1">Always Moving Forward <span class="text-body-secondary"></span></h2>
+            <p class="lead">I stay curious, keep learning, and take every step toward a better future. Every experience is a chance to grow and improve.</p>
+          </div>
+          <div class="col-md-5">
+            <img src="./future.jpg" class="featurette-image img-fluid mx-auto rounded shadow" style="width:500px; height:500px; object-fit:cover;" alt="Future Image">
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section - "My Journey" (Circular Cards) -->
+      <section id="features-section" class="mb-5">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="display-5 fw-bold mb-4">My Journey</h2>
+            <p class="lead text-body-secondary fs-4">Discover more about my path and aspirations</p>
+          </div>
+          
+          <div class="col-lg-4 mx-auto mb-4">
+            <div class="card h-100 text-center p-4 shadow-lg border-0">
+              <img src="./education.jpg" 
+                   class="rounded-circle mx-auto d-block mb-3 shadow-lg" 
+                   style="width:140px; height:140px; object-fit:cover;" 
+                   alt="Education">
+              <div class="card-body">
+                <h3 class="card-title fw-normal">Education</h3>
+                <p class="card-text">I am currently studying and continuing to improve my knowledge and skills for my future career.</p>
+                <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#educationModal">
+                  View Details &raquo;
+                </button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 mx-auto mb-4">
+            <div class="card h-100 text-center p-4 shadow-lg border-0">
+              <img src="./dream.jpg" 
+                   class="rounded-circle mx-auto d-block mb-3 shadow-lg" 
+                   style="width:140px; height:140px; object-fit:cover;" 
+                   alt="Dream">
+              <div class="card-body">
+                <h3 class="card-title fw-normal">My Dream</h3>
+                <p class="card-text">My goal is to achieve success and build a better future through learning and hard work.</p>
+                <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#dreamModal">
+                  View Details &raquo;
+                </button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 mx-auto mb-4">
+            <div class="card h-100 text-center p-4 shadow-lg border-0">
+              <img src="./motivation.jpg" 
+                   class="rounded-circle mx-auto d-block mb-3 shadow-lg" 
+                   style="width:140px; height:140px; object-fit:cover;" 
+                   alt="Motivation">
+              <div class="card-body">
+                <h3 class="card-title fw-normal">My Motivation</h3>
+                <p class="card-text">My motivation is to keep learning new things and becoming a better version of myself.</p>
+                <button class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#motivationModal">
+                  View Details &raquo;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- EDUCATION MODAL -->
+  <div class="modal fade" id="educationModal" tabindex="-1" aria-labelledby="educationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="educationModalLabel">🎓 Education</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-md-8">
+              <p class="lead">I am currently pursuing my education with dedication and focus. Every day is an opportunity to learn new skills and knowledge that will shape my future career.</p>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">📚 Continuous learning mindset</li>
+                <li class="list-group-item">🎯 Career-focused studies</li>
+                <li class="list-group-item">💡 Building strong foundation</li>
+              </ul>
+            </div>
+            <div class="col-md-4 text-center">
+            
+
+
+
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DREAM MODAL -->
+  <div class="modal fade" id="dreamModal" tabindex="-1" aria-labelledby="dreamModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title" id="dreamModalLabel">🌟 My Dream</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-md-8">
+              <p class="lead">My ultimate dream is to achieve professional success and financial stability through continuous learning and determination.</p>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">🏆 Professional success</li>
+                <li class="list-group-item">💰 Financial stability</li>
+                <li class="list-group-item">📈 Career growth</li>
+              </ul>
+            </div>
+            <div class="col-md-4 text-center">
+              
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOTIVATION MODAL -->
+  <div class="modal fade" id="motivationModal" tabindex="-1" aria-labelledby="motivationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header bg-warning text-dark">
+          <h5 class="modal-title" id="motivationModalLabel">💪 My Motivation</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-md-8">
+              <p class="lead">What drives me is the desire to constantly improve and become the best version of myself. Every challenge is a learning opportunity!</p>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">📈 Self-improvement</li>
+                <li class="list-group-item">🔥 Overcoming challenges</li>
+                <li class="list-group-item">✨ Personal growth</li>
+              </ul>
+            </div>
+            <div class="col-md-4 text-center">
+            
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="container py-3 my-4">
+    <p class="text-center text-body-secondary">&copy; 2026 Regie Mae Fat DIT-3H</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script>
+    // Smooth scroll navigation
+    document.addEventListener('DOMContentLoaded', function() {
+      const navLinks = document.querySelectorAll('.navbar-nav .nav-link[data-scroll-to]');
+      
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          
+          const targetId = this.getAttribute('data-scroll-to');
+          const targetSection = document.getElementById(targetId);
+          
+          if (targetSection) {
+            // Calculate offset to account for fixed navbar
+            const navbarHeight = document.querySelector('.navbar').offsetHeight || 70;
+            const targetPosition = targetSection.getBoundingClientRect().top + window.pageYOffset - navbarHeight - 20;
+            
+            window.scrollTo({
+              top: targetPosition,
+              behavior: 'smooth'
+            });
+            
+            // Update active nav link
+            document.querySelector('.navbar-nav .nav-link.active').classList.remove('active');
+            this.classList.add('active');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
